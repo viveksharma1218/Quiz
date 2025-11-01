@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz</title>
+  <link rel="stylesheet" href="quiz.css">
+</head>
+<body>
+ 
+  <h1>Quiz of the Day</h1>
+
+
+  <div class="container">
+   
+    <button class="startQuiz">Start Quiz</button>
+    
+    <div class="box">
+      <p class="question"> Que: this is a question</p>
+      <input class="input1 input" type="checkbox">
+      <label class="label1"> this is option1</label>
+      <br>
+      <input class="input2 input" type="checkbox">
+      <label class="label2"> this is option2</label>
+      <br>
+      <input class="input3 input" type="checkbox">
+      <label class="label3"> this is option3</label>
+      <br>
+      <input class="input4 input" type="checkbox">
+      <label class="label4"> this is option4</label>
+      <br>
+      <button class="submitButton">Submit</button>
+    </div>
+    
+    
+  </div>
+  <div class="rightAnswerPopup popup">
+    <p>Right Answer</p>
+    <p>let's go to Next</p>
+  </div>
+   <div class="wrongAnswerPopup popup">
+    <p>Wrong Answer</p>
+    <p>Quiz Reattempt</p>
+  </div>
+   <div class="lastPopup popup">
+    <p>Congratulation You have completed the Quiz</p>
+  </div>
+
+
+
+
+  <!--
+  <h1>Quiz of the Day</h1>
+  <div class="container">
+    
+    <div class="firstBox">
+      <p>Que1: Your right answer is B</p>
+          <div>
+          <input type="radio" class="checkbox1 wrongCheckBox1" name="firstQuestionAnswers">
+          <label for="checkbox1">A: wrong answer</label>
+          </div>
+          <div>
+          <input type="radio" class="checkbox2 rightCheckBox1" name="firstQuestionAnswers">
+          <label for="checkbox2">B: right answer</label>
+          </div>
+          <div>
+          <input type="radio" class="checkbox3 wrongCheckBox1" name="firstQuestionAnswers">
+          <label for="checkbox3">C: wrong answer</label>
+          </div>
+          <div>
+          <input type="radio" class="checkbox4 wrongCheckBox1" name="firstQuestionAnswers">
+          <label for="checkbox4">D:wrong answer</label>
+          </div>
+    </div>
+     <div class="secondBox">
+      <p>Que2: Your right answer is C</p>
+          <div>
+          <input type="radio" class="checkbox1 wrongCheckBox2" name="secondQuestionAnswers">
+          <label for="checkbox1">A: wrong answer</label>
+          </div>
+          <div>
+          <input type="radio" class="checkbox2 wrongCheckBox2" name="secondQuestionAnswers">
+          <label for="checkbox2">B: wrong answer</label>
+          </div>
+          <div>
+          <input type="radio" class="checkbox3 rightCheckBox2" name="secondQuestionAnswers">
+          <label for="checkbox3">C: right answer</label>
+          </div>
+          <div>
+          <input type="radio" class="checkbox4 wrongCheckBox2" name="secondQuestionAnswers">
+          <label for="checkbox4">D:wrong answer</label>
+          </div>
+    </div>
+
+    <div class="thirdBox">
+      <p>Que3: Your right answer is D</p>
+          <div>
+          <input type="radio" class="checkbox1 wrongCheckBox3" name="thirdQuestionAnswers">
+          <label for="checkbox1">A: wrong answer</label>
+          </div>
+          <div>
+          <input type="radio" class="checkbox2 wrongCheckBox3" name="thirdQuestionAnswers">
+          <label for="checkbox2">B: wrong answer</label>
+          </div>
+          <div>
+          <input type="radio" class="checkbox3 wrongCheckBox3" name="thirdQuestionAnswers">
+          <label for="checkbox3">C: wrong answer</label>
+          </div>
+          <div>
+          <input type="radio" class="checkbox4 rightCheckBox3" name="thirdQuestionAnswers">
+          <label for="checkbox4">D:right answer</label>
+          </div>
+    </div>
+
+    <div class="fourthBox">
+      <p>Que4: Your right answer is A</p>
+          <div>
+          <input type="radio" class="checkbox1 rightCheckBox4" name="fourthQuestionAnswers">
+          <label for="checkbox1">A: right answer</label>
+          </div>
+          <div>
+          <input type="radio" class="checkbox2 wrongCheckBox4" name="fourthQuestionAnswers">
+          <label for="checkbox2">B: wrong answer</label>
+          </div>
+          <div>
+          <input type="radio" class="checkbox3 wrongCheckBox4" name="fourthQuestionAnswers">
+          <label for="checkbox3">C: wrong answer</label>
+          </div>
+          <div>
+          <input type="radio" class="checkbox4 wrongCheckBox4" name="fourthQuestionAnswers">
+          <label for="checkbox4">D:wrong answer</label>
+          </div>
+    </div>
+
+    <div class="fifthBox">
+      <p>Que5: Your right answer is B</p>
+          <div>
+          <input type="radio" class="checkbox1 wrongCheckBox5" name="fifthQuestionAnswers">
+          <label for="checkbox1">A: wrong answer</label>
+          </div>
+          <div>
+          <input type="radio" class="checkbox2 rightCheckBox5" name="fifthQuestionAnswers">
+          <label for="checkbox2">B: right answer</label>
+          </div>
+          <div>
+          <input type="radio" class="checkbox3 wrongCheckBox5" name="fifthQuestionAnswers">
+          <label for="checkbox3">C: wrong answer</label>
+          </div>
+          <div>
+          <input type="radio" class="checkbox4 wrongCheckBox5" name="fifthQuestionAnswers">
+          <label for="checkbox4">D:wrong answer</label>
+          </div>
+    </div>
+
+    <div class="sixthBox">
+      <p>Que6: Your right answer is B</p>
+          <div>
+          <input type="radio" class="checkbox1 wrongCheckBox6" name="sixthQuestionAnswers">
+          <label for="checkbox1">A: wrong answer</label>
+          </div>
+          <div>
+          <input type="radio" class="checkbox2 wrongCheckBox6" name="sixthQuestionAnswers">
+          <label for="checkbox2">B: wrong answer</label>
+          </div>
+          <div>
+          <input type="radio" class="checkbox3 rightCheckBox6" name="sixthQuestionAnswers">
+          <label for="checkbox3">C: right answer</label>
+          </div>
+          <div>
+          <input type="radio" class="checkbox4 wrongCheckBox6" name="sixthQuestionAnswers">
+          <label for="checkbox4">D:wrong answer</label>
+          </div>
+    </div>
+
+    <div class="seventhBox">
+      <p>Que7: Your right answer is D</p>
+          <div>
+          <input type="radio" class="checkbox1 wrongCheckBox7" name="seventhQuestionAnswers">
+          <label for="checkbox1">A: wrong answer</label>
+          </div>
+          <div>
+          <input type="radio" class="checkbox2 wrongCheckBox7" name="seventhQuestionAnswers">
+          <label for="checkbox2">B: wrong answer</label>
+          </div>
+          <div>
+          <input type="radio" class="checkbox3 wrongCheckBox7" name="seventhQuestionAnswers">
+          <label for="checkbox3">C: wrong answer</label>
+          </div>
+          <div>
+          <input type="radio" class="checkbox4 rightCheckBox7" name="seventhQuestionAnswers">
+          <label for="checkbox4">D:right answer</label>
+          </div>
+    </div>
+
+     <div class="eigthBox">
+      <p>Que8: Your right answer is A</p>
+          <div>
+          <input type="radio" class="checkbox1 rightCheckBox8" name="eigthQuestionAnswers">
+          <label for="checkbox1">A: right answer</label>
+          </div>
+          <div>
+          <input type="radio" class="checkbox2 wrongCheckBox8" name="eigthQuestionAnswers">
+          <label for="checkbox2">B: wrong answer</label>
+          </div>
+          <div>
+          <input type="radio" class="checkbox3 wrongCheckBox8" name="eigthQuestionAnswers">
+          <label for="checkbox3">C: wrong answer</label>
+          </div>
+          <div>
+          <input type="radio" class="checkbox4 wrongCheckBox8" name="eigthQuestionAnswers">
+          <label for="checkbox4">D:wrong answer</label>
+          </div>
+    </div>
+
+     <div class="ninthBox">
+      <p>Que9: Your right answer is C</p>
+          <div>
+          <input type="radio" class="checkbox1 wrongCheckBox9" name="ninthQuestionAnswers">
+          <label for="checkbox1">A: wrong answer</label>
+          </div>
+          <div>
+          <input type="radio" class="checkbox2 wrongCheckBox9" name="ninthQuestionAnswers">
+          <label for="checkbox2">B: wrong answer</label>
+          </div>
+          <div>
+          <input type="radio" class="checkbox3 rightCheckBox9" name="ninthQuestionAnswers">
+          <label for="checkbox3">C: right answer</label>
+          </div>
+          <div>
+          <input type="radio" class="checkbox4 wrongCheckBox9" name="ninthQuestionAnswers">
+          <label for="checkbox4">D:wrong answer</label>
+          </div>
+    </div>
+
+      <div class="tenthBox">
+      <p>Que10: Your right answer is B</p>
+          <div>
+          <input type="radio" class="checkbox1 wrongCheckBox10" name="tenthQuestionAnswers">
+          <label for="checkbox1">A: wrong answer</label>
+          </div>
+          <div>
+          <input type="radio" class="checkbox2 rightCheckBox10" name="tenthQuestionAnswers">
+          <label for="checkbox2">B: right answer</label>
+          </div>
+          <div>
+          <input type="radio" class="checkbox3 wrongCheckBox10" name="tenthQuestionAnswers">
+          <label for="checkbox3">C: wrong answer</label>
+          </div>
+          <div>
+          <input type="radio" class="checkbox4 wrongCheckBox10" name="tenthQuestionAnswers">
+          <label for="checkbox4">D:wrong answer</label>
+          </div>
+    </div>
+  </div>
+  <div class="rightAnswerPopup">
+    <p>Right Answer</p>
+    <p>let's go to Next</p>
+  </div>
+   <div class="wrongAnswerPopup">
+    <p>Wrong Answer</p>
+    <p>Quiz Reattempt</p>
+  </div>
+   <div class="lastPopup">
+    <p>Congratulation You have completed the Quiz</p>
+  </div>
+  -->
+
+  <script src="quiz.js"></script>
+</body>
+</html>

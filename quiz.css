@@ -1,0 +1,209 @@
+
+h1{
+  text-align: center;  /* text will be at the center of the line*/
+  color:orange;    /*  text color */
+}
+.container{  /* Access class attribute */
+  margin-top:60px;  /* space above our container */
+  margin-left : 280px; /* space left side of our container */
+  padding-top:50px;
+  width:800px;     
+  height:400px;
+  background-color: blueviolet;
+  border-radius:20px;   /* to make corner rounded */
+}
+.startQuiz{
+  width:130px;
+  height:50px;
+  border-radius:10px;  /* to make corner rounded */
+  margin:150px 320px;  /* using shortcut for making space around button */
+  background-color:black;
+  border:none; /* remove default borders */
+  color:white;   /* color of text */
+  transition:.3s;  /* time to make transition */
+  font-size:20px;  /* size of text */
+}
+.startQuiz:hover{
+  opacity:.7;
+}
+.box{
+ margin-left:100px;
+ height:300px;
+ width:600px;
+ display: none;
+ font-size:30px;
+}
+.submitButton{
+  width:150px;
+  height:35px;
+  border-radius:10px;
+  background-color: black;
+  color:white;
+  border:none;
+  margin-top:50px;
+  margin-left:200px;
+}
+.submitButton:hover{
+  opacity:.7;
+  cursor:pointer;
+}
+.submitButton:active{
+  opacity:1;
+}
+.popup{
+  position:fixed; /* always stay on the same place*/
+  top: 10px;      /* distance from the top of webpage */
+  left:40%;      /* distance from the left of webpage */
+  height:150px;
+  width:300px;
+  text-align: center; /* make text align horizontally center */
+  border-radius:10px; /* rounded border */
+  display:none;       /* hide the element */
+  transition: .3s;    /* transition time */
+}
+
+.rightAnswerPopup{
+  background-color: rgb(106, 177, 107);
+  
+}
+.wrongAnswerPopup{
+  background-color: rgb(164, 50, 50);
+  
+}
+.lastPopup{
+  background-color: rgb(106, 177, 107);
+  font-size:25px;
+  display:block;
+}
+
+
+
+
+
+
+/*
+.firstBox{
+  position:absolute;
+  top:50px;
+  left:100px;
+  width:600px;
+  height:350px;
+  display:none;
+}
+p{
+  font-size:30px;
+}
+.checkBox{
+  display:inline-block;
+}
+label{
+  font-size:30px;
+}
+.secondBox{
+  position:absolute;
+  top:50px;
+  left:100px;
+  width:600px;
+  height:350px;
+  display:none;
+}
+.thirdBox{
+  position:absolute;
+  top:50px;
+  left:100px;
+  width:600px;
+  height:350px;
+  display:none;
+}
+.fourthBox{
+  position:absolute;
+  top:50px;
+  left:100px;
+  width:600px;
+  height:350px;
+  display:none;
+}
+.fifthBox{
+  position:absolute;
+  top:50px;
+  left:100px;
+  width:600px;
+  height:350px;
+  display:none;
+}
+.sixthBox{
+  position:absolute;
+  top:50px;
+  left:100px;
+  width:600px;
+  height:350px;
+  display:none;
+}
+.seventhBox{
+  position:absolute;
+  top:50px;
+  left:100px;
+  width:600px;
+  height:350px;
+  display:none;
+}
+.eigthBox{
+  position:absolute;
+  top:50px;
+  left:100px;
+  width:600px;
+  height:350px;
+  display:none;
+}
+.ninthBox{
+  position:absolute;
+  top:50px;
+  left:100px;
+  width:600px;
+  height:350px;
+  display:none;
+}
+.tenthBox{
+  position:absolute;
+  top:50px;
+  left:100px;
+  width:600px;
+  height:350px;
+  display:none;
+}
+.rightAnswerPopup{
+  position:fixed;
+  top: 10px;
+  left:40%;
+  height:150px;
+  width:300px;
+  background-color: green;
+  text-align: center;
+  border-radius:10px;
+  display:none;
+  transition: .3s;
+}
+.wrongAnswerPopup{
+  position:fixed;
+  top: 10px;
+  left:40%;
+  height:150px;
+  width:300px;
+  background-color: rgb(203, 7, 7);
+  text-align: center;
+  border-radius:10px;
+  display:none;
+  transition: .5s;
+}
+.lastPopup{
+   position:fixed;
+  top: 150px;
+  left:35%;
+  height:150px;
+  width:400px;
+  background-color: rgb(7, 203, 10);
+  text-align: center;
+  border-radius:10px;
+  display:none;
+  transition: .7s;
+}
